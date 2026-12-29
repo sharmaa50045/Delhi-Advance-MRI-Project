@@ -1,0 +1,6 @@
+{
+  "name": "Delhi Advance MRI Centre",
+  "description": "Affordable MRI (from ₹2,999), CT Scan (from ₹1,799), Ultrasound, Digital X-Ray, Blood Tests, and Dr. Arun Yadav on-call home visits across Rohini, Pitampura, Prashant Vihar, Mangolpuri, Budh Vihar, and Kirari, Delhi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
